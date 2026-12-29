@@ -6,6 +6,16 @@ The program has nothing of the original in it. It reads the islands, the models,
 
 <img src="docs/screenshots/1-title.png" width="256" height="192" alt="The title: the carrier turns on a sea at sunset"> <img src="docs/screenshots/2-launch.png" width="256" height="192" alt="A Manta starts from the deck of the carrier"> <img src="docs/screenshots/3-battle.png" width="256" height="192" alt="A Manta at the enemy's carrier, with missiles and fighters in the air">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Carrier Command Enhancer](https://spun.nextbestnetwork.com/catalogue/6aeq0m). On a Next with SPUN:
+
+```
+.spun get 6aeq0m
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/6aeq0m/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/carrier_command](https://www.stalepixels.com/dev/spooge/carrier_command/).
+
 ## What you need
 
 - A ZX Spectrum Next. 1 MB is enough.
