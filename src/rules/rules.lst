@@ -1,0 +1,7 @@
+common_31.c
+objects_pass.c
+objects_move.c
+objects_fight.c
+objects_shots.c
+@objects_main.lst
+@strategy_main.lst

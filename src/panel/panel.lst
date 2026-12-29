@@ -1,0 +1,6 @@
+input.c
+click.c
+window.c
+@shared_main.lst
+@../rules/helpers_main.lst
+@../draw/draw_main.lst

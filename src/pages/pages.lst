@@ -1,0 +1,8 @@
+facts.c
+map.c
+damage.c
+fitting.c
+over.c
+shape.c
+@pages_main.lst
+@../draw/draw_main.lst

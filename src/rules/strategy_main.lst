@@ -1,0 +1,8 @@
+strategy_main.c
+@helpers_main.lst
+../game/rnd.c
+../panel/shared.c
+@../draw/draw_main.lst
+../../lib/gitinit2gameshit/src/mem/sp_far16.c
+../../lib/gitinit2gameshit/src/mem/sp_far16_ptr.c
+../../lib/gitinit2gameshit/src/mem/sp_far16_u8.c

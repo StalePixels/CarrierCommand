@@ -1,0 +1,5 @@
+../rules/common_33.c
+../rules/objects_craft.c
+../rules/objects_enemy.c
+@../rules/objects_main.lst
+@../rules/strategy_main.lst

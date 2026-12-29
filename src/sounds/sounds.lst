@@ -1,0 +1,3 @@
+../sound/chips.c
+../sound/effects.c
+../sound/tune.c

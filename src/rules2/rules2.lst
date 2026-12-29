@@ -1,0 +1,8 @@
+../rules/common_32.c
+../rules/start.c
+../rules/strategy_carrier.c
+../rules/strategy_enemy.c
+../rules/strategy_islands.c
+../rules/strategy_manta.c
+../rules/strategy_supply.c
+@../rules/strategy_main.lst

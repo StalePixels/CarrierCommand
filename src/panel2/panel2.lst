@@ -1,0 +1,9 @@
+../panel/show.c
+../panel/radar.c
+../panel/setup.c
+@../panel/shared_main.lst
+@../draw/draw_main.lst
+asset_console0_zx7.asm
+asset_console1_zx7.asm
+asset_console2_zx7.asm
+asset_radar_bin.asm

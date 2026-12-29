@@ -1,0 +1,4 @@
+../pages/tables.c
+../pages/drag.c
+../pages/noise.c
+@../draw/draw_main.lst

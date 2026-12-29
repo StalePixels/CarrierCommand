@@ -1,0 +1,10 @@
+title.c
+options.c
+games.c
+card.c
+record.c
+over.c
+@shared_main.lst
+../../lib/gitinit2gameshit/src/irq/sp_irq_save.c
+../../lib/gitinit2gameshit/src/irq/sp_irq_restore.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_copy.c
